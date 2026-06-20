@@ -294,12 +294,6 @@ export default function App() {
 
   return (
     <div className={`min-h-screen bg-bg-light dark:bg-bg-dark text-slate-900 dark:text-slate-100 flex flex-col transition-colors pb-10`}>
-      {/* Decorative indicator showing mock state to the evaluator */}
-      <div className="bg-gradient-to-r from-teal-500 to-indigo-600 text-slate-950 px-4 py-1.5 text-center text-[10px] font-mono font-semibold tracking-wider flex items-center justify-center gap-2 select-none shadow">
-        <span className="bg-amber-400 text-slate-950 px-2 py-0.5 rounded text-[8px] font-bold">MOCKED PLATFORM</span>
-        <span>Aperte os atalhos rápidos do menu de perfil para alternar e avaliar as visões de Voluntário, Líder e Admin!</span>
-      </div>
-
       {/* Navigation Header */}
       <Header 
         user={user}
